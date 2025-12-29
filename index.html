@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8">
+<title>My Love ❤️</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<style>
+body{
+margin:0;
+background:#0a0014;
+font-family: Arial;
+color:white;
+text-align:center;
+overflow:hidden;
+}
+
+/* عنوان */
+header{
+padding:25px;
+font-size:26px;
+color:#ff4273;
+}
+
+/* قلوب */
+.heart{
+position:fixed;
+bottom:-10px;
+color:#ff2f72;
+font-size:22px;
+animation:floatUp 5s linear infinite;
+opacity:0.8;
+}
+@keyframes floatUp{
+from{transform:translateY(0);}
+to{transform:translateY(-120vh);}
+}
+
+/* الصور */
+.gallery{
+width:92%;
+max-width:430px;
+margin:auto;
+border-radius:25px;
+overflow:hidden;
+box-shadow:0 0 30px rgba(255,0,72,.6);
+}
+
+.gallery img{
+width:100%;
+height:100%;
+object-fit:cover;
+animation:fade 1.3s ease;
+}
+
+@keyframes fade{
+from{opacity:0;}
+to{opacity:1;}
+}
+
+/* الرسالة */
+.message{
+margin-top:25px;
+padding:20px;
+font-size:18px;
+line-height:2.1;
+background:#13001e;
+border-radius:25px;
+box-shadow:0 0 25px rgba(255,0,72,.5);
+}
+
+/* لينك */
+.music{
+margin-top:18px;
+color:#ff7fa0;
+font-size:17px;
+text-decoration:none;
+display:block;
+}
+
+footer{
+margin-top:25px;
+font-size:18px;
+color:#ffa4b9;
+}
+</style>
+</head>
+
+<body>
+
+<header>❤️ For You My Love ❤️</header>
+
+<!-- موسيقى AutoPlay -->
+<iframe width="0" height="0"
+src="https://www.youtube.com/embed/nyuo9-OjNNg?autoplay=1&loop=1&playlist=nyuo9-OjNNg"
+frameborder="0" allow="autoplay">
+</iframe>
+
+<div class="gallery">
+<img id="photo" src="img1.jpg">
+</div>
+
+<div class="message">
+انا عمرى ما حبيت حد زى ما حبيتك ولا كان فى دماغى الحب ومكانش فى حساباتى انى احب بصراحه  
+بس اما شوفتك وعرفتك لقيت نفسى بحبك من غير ما افكر مره  
+اكتر حاجه مهمه فى حياتى هى انتى  
+مش فارق معايا حد ف الدنيا غيرك  
+و وجودك و كلامك و نظراتك ليا  
+دى اكتر حاجه فرقت معايا  
+غير كدا مفيش حاجه ف الدنيا تهمنى  
+ومستعد اخسر اى حاجه ف الدنيا  
+بس تبقى موجوده و تفضلى معايا  
+i love you meme ❤️  
+انتى عمرى و حياتى و دنيتى  
+بحبك لحد اخر لحظه و اخر نفس ❤️
+</div>
+
+<a class="music" href="https://www.youtube.com/watch?v=nyuo9-OjNNg" target="_blank">
+🎧 Click لو الصوت متمنع
+</a>
+
+<footer>I Love You Forever 💖</footer>
+
+<script>
+let images = ["img1.jpg","img2.jpg","img3.jpg","img4.jpg","img5.jpg","img6.jpg"];
+let x = 0;
+setInterval(()=>{
+x++;
+if(x >= images.length) x = 0;
+document.getElementById("photo").src = images[x];
+}, 2000);
+
+// قلوب طايرة
+setInterval(()=>{
+let heart = document.createElement("div");
+heart.className="heart";
+heart.innerHTML="❤️";
+heart.style.left = Math.random()*100+"%";
+heart.style.fontSize = (20 + Math.random()*25)+"px";
+document.body.appendChild(heart);
+setTimeout(()=>heart.remove(),5000);
+},400);
+</script>
+
+</body>
+</html>
